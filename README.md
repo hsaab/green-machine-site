@@ -20,4 +20,4 @@ The homepage links to `privacy.html` and the privacy policy links back to `index
 
 ## Contact
 
-The contact on the privacy policy is `CONTACT_EMAIL_PLACEHOLDER`. It is a placeholder until the owner's developer contact email is provided.
+The contact on the privacy policy is the owner's contact address shown on that page.
